@@ -13,7 +13,6 @@ int main() {
             cin >> arr[i][j];
         }
     }
-
     bool symmetric = true;
     for (int i = 0; i < n && symmetric; i++) {
         for (int j = 0; j < n; j++) {
@@ -23,12 +22,10 @@ int main() {
             }
         }
     }
-
     if (symmetric){
-        cout << "Matrix is Symmetric\n";
+        cout << "Matrix is Symmetric";
     }
     else{
-        cout << "Matrix is Asymmetric\n";
+        cout << "Matrix is Asymmetric";
 }
-
 }
